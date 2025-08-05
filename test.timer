@@ -1,0 +1,9 @@
+[Unit]
+Description=Test timer
+
+[Timer]
+OnCalendar=*:*:00
+Unit=test.service
+
+[Install]
+WantedBy=timers.target
