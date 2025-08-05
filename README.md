@@ -5,5 +5,5 @@
 Лог записывается в файл /var/log/monitoring.log
 
 **Расположение файлов**  
-monitoring.sh - /usr/local/bin/
+monitoring.sh - /usr/local/bin/  
 test.* - /etc/systemd/system/
